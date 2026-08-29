@@ -1,64 +1,62 @@
+---
+layout: default
+title: ASRAB Privacy Policy
+permalink: /privacy-policy/
+---
+
 # ASRAB Privacy Policy
 
-Last updated: June 5, 2026
+Last updated: August 29, 2026
 
-ASRAB is a free women’s safety support app. ASRAB helps users access safety tools, nearby safe-place information, SOS sharing, and anonymous community reporting.
+ASRAB is a women’s safety companion app for public transport in Uzbekistan. This privacy policy explains what information the app collects, how it is used, and what choices users have.
 
 ## Information We Collect
 
-ASRAB may collect:
+ASRAB may collect the following information:
 
-- Email address, used for account login and authentication.
-- Firebase user ID, used to connect reports and account actions to the correct account.
-- Location data, used to show nearby safe places, support SOS sharing, and attach location to reports when the user submits a report.
-- Report content, including category, description, and optional location.
-- Optional report photos, if the user chooses to upload a photo.
-- Support request content, if the user submits a support form.
-
-ASRAB does not ask users to provide their real name, age, gender, phone number, or profile photo.
+- Account information: email address used for Firebase Authentication.
+- Report information: incident category, description, timestamp, approximate location, and optional photo.
+- Location information: current GPS location when using maps, SOS sharing, safe-place suggestions, or anonymous reporting.
+- App settings: selected language, theme, emergency number, and trusted contacts stored locally on the device where applicable.
 
 ## How We Use Information
 
-We use information to:
+ASRAB uses collected information to:
 
-- Provide login and account features.
-- Show nearby safe places and safety-related map features.
-- Allow users to submit safety reports.
-- Display anonymous community incident pins.
-- Review support requests and safe-place suggestions.
-- Improve ASRAB’s safety features.
+- Allow users to log in securely.
+- Attach location to SOS messages and anonymous reports.
+- Show nearby safe places and community incident pins.
+- Store private reports under the user’s account.
+- Upload optional report photos to Firebase Storage.
+- Improve safety-related app functionality.
 
-## Location Data
+## Anonymous Community Pins
 
-ASRAB uses location to show maps, nearby safe places, SOS sharing, and safety features. If a user submits a report, the report may include latitude and longitude.
+ASRAB may publish anonymous community incident pins on the map. These pins do not include the user’s email, name, or direct personal identity fields.
 
-Public community incident pins may show an incident location, but they do not include direct identity fields such as name or email.
-
-## Photos
-
-Users may optionally attach photos to reports. Uploaded photos are stored securely using Firebase Storage and are connected to the user’s report.
+Users should not include personal names, phone numbers, addresses, social media accounts, or other identifying details in public report descriptions.
 
 ## Data Storage
 
-ASRAB uses Firebase Authentication, Firebase Firestore, and Firebase Storage.
+ASRAB uses Firebase services, including Firebase Authentication, Cloud Firestore, and Firebase Storage.
 
-Reports, support requests, and optional uploaded photos may be stored in Firebase. ASRAB administrators may review reports and support requests for safety, moderation, support, and app improvement.
-
-## Emergency Disclaimer
-
-ASRAB is a support tool and does not replace police, ambulance, emergency services, or professional help.
-
-If you are in immediate danger, call your local emergency number first.
+Private reports are stored under the authenticated user’s account. Report photos are stored in Firebase Storage paths linked to the user account.
 
 ## Data Deletion
 
-Users can delete their reports or delete their account from the Profile section of the app.
+Users can delete their reports from the Profile section of the app. Users can also delete their account from the Profile section. Account deletion removes the Firebase Authentication account, account-linked Firestore reports and incident pins, uploaded report photos stored in Firebase Storage, account-linked support requests and suggestions, and trusted contacts stored locally by ASRAB on the device.
 
-Deleting an account removes account-related report data controlled by ASRAB. Some public incident data may be retained in anonymized or safety-related form where necessary for community safety and moderation.
+Users who cannot access the app may request account and data deletion using the public ASRAB account-deletion page:
 
-## Children
+https://xolboyevashaxriniso.github.io/asrab-privacy/
 
-ASRAB is not intended for children under 13. Users should only use ASRAB if they are allowed to use online services in their region.
+## Safety Disclaimer
+
+ASRAB is a support tool and does not replace police, medical, or emergency services. Community incident pins, safety ratings, and safe-place suggestions may be incomplete or inaccurate. If a user is in immediate danger, they should call emergency services first.
+
+## Children and Safety
+
+ASRAB is designed for safety support. Users should use the app responsibly and should not submit false, harmful, identifying, or abusive reports.
 
 ## Contact
 
