@@ -1,86 +1,50 @@
----
-title: ASRAB Account and Data Deletion
----
-
 # ASRAB Account and Data Deletion
 
-ASRAB users can request deletion of their account and associated data.
+ASRAB users can permanently delete their account and associated personal data from the app or request deletion when they cannot access the app.
 
-## How to delete your account
+## Delete your account inside ASRAB
 
-You can delete your account inside the ASRAB app:
+1. Open ASRAB and sign in.
+2. Open **Profile**.
+3. Tap **Delete account**.
+4. Confirm permanent deletion.
 
-1. Open ASRAB.
-2. Go to Profile.
-3. Open Account.
-4. Tap Delete account.
-5. Confirm deletion.
+When the request succeeds, ASRAB deletes:
 
-If you cannot access the app, email us at:
+- the user's Firebase Authentication account;
+- private reports linked to the account;
+- community incident pins created from those reports;
+- uploaded report photos linked to those reports;
+- support requests and safe-place suggestions linked to the account; and
+- trusted-contact information stored locally by ASRAB on that device.
 
-asrab.support@gmail.com
+Deletion is permanent and cannot be undone.
 
-Use the subject line:
+## Request deletion without access to the app
 
-ASRAB Account Deletion Request
+Email [asrab.support@gmail.com](mailto:asrab.support@gmail.com?subject=ASRAB%20Account%20Deletion%20Request) from the email address used for the ASRAB account with the subject **ASRAB Account Deletion Request**.
 
-Please send the email from the same email address used for your ASRAB account.
+ASRAB may ask for limited information needed to verify ownership of the account. Do not send a password, verification code, identity document, precise location, or other unnecessary sensitive information.
 
-## Data that will be deleted
+Verified email requests will be processed as soon as reasonably possible and within 30 days. ASRAB will confirm when deletion is complete.
 
-When your account is deleted, ASRAB deletes or removes:
+## Delete reports without deleting your account
 
-- Your Firebase Authentication account.
-- Your private local/report records connected to your account, where technically possible.
-- Uploaded report photos connected to your account, where technically possible.
-- Account-related identifiers stored for app functionality.
+1. Open ASRAB and sign in.
+2. Open **Profile**.
+3. Tap **Delete my reports**.
+4. Confirm deletion.
 
-## Data that may be kept
+This removes the user's private reports, the community incident pins created from them, and their uploaded report photos. It does not delete the ASRAB account or unrelated account settings.
 
-Anonymous community incident pins may be kept if they do not contain personal identity information. These pins are used only to show community safety signals.
+Users who cannot access the app can email [asrab.support@gmail.com](mailto:asrab.support@gmail.com?subject=ASRAB%20Data%20Deletion%20Request) with the subject **ASRAB Data Deletion Request**.
 
-If a report contains illegal, harmful, or safety-critical content, ASRAB may retain limited records for safety, legal, abuse-prevention, or platform compliance reasons.
+## Data that may remain temporarily
 
-## Retention period
-
-Deletion requests are processed as soon as possible. Some backup or security logs may remain for up to 30 days before being fully removed.
-
-## How to delete only your data without deleting your account
-
-You can delete some data inside the ASRAB app without deleting your account.
-
-To delete your reports in the app:
-
-1. Open ASRAB.
-2. Go to Profile.
-3. Open Account.
-4. Tap Delete my reports.
-5. Confirm deletion.
-
-You can also request deletion of report data by email.
-
-Email us at:
-
-asrab.support@gmail.com
-
-Use the subject line:
-
-ASRAB Data Deletion Request
-
-Please send the email from the same email address used for your ASRAB account.
-
-You may request deletion of:
-
-- Your private reports.
-- Uploaded report photos connected to your reports.
-- Account-related app data connected to your reports.
-
-Anonymous community incident pins may be kept if they do not contain personal identity information and are used only for community safety signals.
-
-Deletion requests are processed as soon as possible. Some backup or security logs may remain for up to 30 days.
+ASRAB does not intentionally keep active copies of account-linked reports, photos, incident pins, support requests, or authentication records after deletion completes. Limited security logs, service-provider backups, or deletion-request correspondence may remain temporarily where required for security, fraud prevention, legal compliance, or reliable backup operation. Such information is not used for advertising and is removed or de-identified according to the applicable retention schedule.
 
 ## Contact
 
-For questions, contact:
+For deletion or privacy questions, contact [asrab.support@gmail.com](mailto:asrab.support@gmail.com).
 
-asrab.support@gmail.com
+Read the [ASRAB Privacy Policy](https://xolboyevashaxriniso.github.io/asrab-privacy/privacy-policy).
