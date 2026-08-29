@@ -1,3 +1,9 @@
+---
+layout: default
+title: ASRAB Account and Data Deletion
+permalink: /account-deletion/
+---
+
 # ASRAB Account and Data Deletion
 
 ASRAB users can permanently delete their account and associated personal data from the app or request deletion when they cannot access the app.
